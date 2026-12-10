@@ -1,0 +1,24 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# marimo session state and static exports (regenerate with `marimo export html`)
+__marimo__/
+*.html
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Handwritten notes and scans stay local: large binaries, and they include worked textbook problems.
+# Only the empty folder is tracked, through its .gitkeep.
+weeks/*/notes/*
+!weeks/*/notes/.gitkeep
+
+# Claude Code worktrees are separate git checkouts.
+.claude/worktrees/
