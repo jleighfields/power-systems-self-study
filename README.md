@@ -112,3 +112,7 @@ Python kernel behind the page. HTML exports are git-ignored.
 | Mohan, *Electric Power Systems: A First Course* | 2012 | Primary text for ECE461 |
 
 Notebook problem sets take their Schaum's citations, including chapter numbers and first pages for the editions above, from `src/powersys/books.py`. A different edition needs its chapter numbers updated there.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
